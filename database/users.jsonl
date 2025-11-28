@@ -1,0 +1,196 @@
+{
+    "_id": {
+      "$oid": "65b0d92331e12d12b4c7949f"
+    },
+    "firstName": "Bromley",
+    "lastName": "Estates",
+    "description": null,
+    "photo": "default.png",
+    "email": "developments@bromleyestatesmarbella.com",
+    "contact": "+34952939460",
+    "otpCode": {
+      "code": null,
+      "expireAt": null,
+      "_id": {
+        "$oid": "65b0d92331e12d12b4c7949c"
+      },
+      "createdAt": {
+        "$date": "2024-01-24T09:32:19.624Z"
+      },
+      "updatedAt": {
+        "$date": "2024-01-24T09:32:19.624Z"
+      }
+    },
+    "agents": [],
+    "exAgents": [],
+    "isAmbassador": false,
+    "isAdminCreated": true,
+    "role": [
+      "super-agent"
+    ],
+    "permissions": [
+      "search-development-properties",
+      "add-edit-development-properties",
+      "AI-search",
+      "map-search",
+      "AI-description",
+      "property-insights",
+      "tours",
+      "CRM",
+      "agency-leads",
+      "own-leads",
+      "assign-leads",
+      "lead-status",
+      "lead-export",
+      "segments",
+      "email-integration",
+      "property-match"
+    ],
+    "fcmToken": [],
+    "isOnline": false,
+    "socketIds": [
+      "EQ1peNFCJn9r2DFlAAJX",
+      "mJPr4NjKjyPyipu_AAJZ",
+      "CIWMT8zGPUZ1PSnVAAJj",
+      "4TARvXbBnTOP7YxSAAHu",
+      "iGxhzD0o7ZhXEmTlAACU"
+    ],
+    "active": "active",
+    "lastLogin": {
+      "$date": "2024-01-24T01:48:55.352Z"
+    },
+    "agency": {
+      "name": "Bromley Estates SL",
+      "logo": "agency.png",
+      "email": "developments@bromleyestatesmarbella.com",
+      "website": "http://www.bromleyestates.com",
+      "taxId": "B-93278273",
+      "fiscalId": "Centro Comercial El Rosario s/n, C.N. 340 km 188, Urb. El Rosario, 29604 Marbella",
+      "city": "Marbella",
+      "country": "Spain",
+      "state": "Andalusia",
+      "zipCode": "11111",
+      "contactDetails": [
+        {
+          "address": "Centro Comercial El Rosario s/n, C.N. 340 km 188, Urb. El Rosario, 29604 Marbella",
+          "contact": [
+            {
+              "phone": "+34952939460",
+              "name": "Bromley Estates",
+              "_id": {
+                "$oid": "66bb342bd90365910b754fda"
+              },
+              "createdAt": {
+                "$date": "2024-08-13T10:23:39.753Z"
+              },
+              "updatedAt": {
+                "$date": "2024-08-13T10:23:39.753Z"
+              }
+            }
+          ],
+          "_id": {
+            "$oid": "66bb342bd90365910b754fd9"
+          },
+          "createdAt": {
+            "$date": "2024-08-13T10:23:39.753Z"
+          },
+          "updatedAt": {
+            "$date": "2024-08-13T10:23:39.753Z"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "66bb342bd90365910b754fd8"
+      },
+      "createdAt": {
+        "$date": "2024-08-13T10:23:39.753Z"
+      },
+      "updatedAt": {
+        "$date": "2024-08-13T10:23:39.753Z"
+      }
+    },
+    "imap": {
+      "user": null,
+      "password": null,
+      "host": "imap.gmail.com",
+      "port": 993,
+      "authTimeout": 10000,
+      "tls": true,
+      "tlsOptions": {
+        "rejectUnauthorized": false
+      },
+      "_id": {
+        "$oid": "65b0d92331e12d12b4c7949d"
+      },
+      "createdAt": {
+        "$date": "2024-01-24T09:32:19.625Z"
+      },
+      "updatedAt": {
+        "$date": "2024-01-24T09:32:19.625Z"
+      }
+    },
+    "blockedAgencies": [],
+    "broadcastPreference": {
+      "type": [
+        "property-wanted",
+        "property-for-sale",
+        "property-for-rent",
+        "open-house"
+      ],
+      "towns": [],
+      "_id": {
+        "$oid": "65b0d92331e12d12b4c7949e"
+      },
+      "createdAt": {
+        "$date": "2024-01-24T09:32:19.625Z"
+      },
+      "updatedAt": {
+        "$date": "2024-01-24T09:32:19.625Z"
+      }
+    },
+    "cus": "cus_QcVxqLFvrDE2I7",
+    "pushNotifications": true,
+    "inAppNotifications": true,
+    "password": "$2b$12$delPc8LLM4.GYAUhtC69duXYcVefEeLOtkRFctT723MOQTRz83.8e",
+    "contactDetails": [],
+    "createdAt": {
+      "$date": "2024-01-24T09:32:19.625Z"
+    },
+    "updatedAt": {
+      "$date": "2024-10-18T11:23:49.218Z"
+    },
+    "__v": 0,
+    "subscription": {
+      "subscription": null,
+      "plan": null,
+      "startDate": null,
+      "endDate": null,
+      "dueDate": null,
+      "packageId": {
+        "$oid": "66a7f09b0995406cca7a8e72"
+      },
+      "boughtAddons": [],
+      "totalListings": 9999,
+      "availableListings": 9991,
+      "totalAgents": 9999,
+      "availableAgents": 9998,
+      "totalFeaturedListings": 0,
+      "availableFeaturedListings": 0,
+      "isActive": true,
+      "_id": {
+        "$oid": "66b170d820c000d49a5ba927"
+      },
+      "createdAt": {
+        "$date": "2024-08-06T00:39:52.029Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-17T17:50:24.483Z"
+      },
+      "addons": []
+    },
+    "superAgent": {
+      "$oid": "65b0d92331e12d12b4c7949f"
+    },
+    "importListings": false,
+    "isDetailsAdded": true
+  }

@@ -1,0 +1,30 @@
+{
+    "BASE_HEADERS": {
+        "accept": "*/*",
+        "content-type": "text/html; charset=UTF-8",
+        "priority": "u=0, i",
+        "sec-ch-device-memory": "8",
+        "sec-ch-ua": "\"Chromium\";v=\"130\", \"Google Chrome\";v=\"130\", \"Not?A_Brand\";v=\"99\"",
+        "sec-ch-ua-arch": "arm",
+        "sec-ch-ua-full-version-list": "\"Chromium\";v=\"130.0.6723.92\", \"Google Chrome\";v=\"130.0.6723.92\", \"Not?A_Brand\";v=\"99.0.0.0\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-model": "",
+        "sec-ch-ua-platform": "macOS",
+        "sec-fetch-dest": "document",
+        "sec-fetch-mode": "navigate",
+        "sec-fetch-site": "same-origin",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+        "accept-ranges": "bytes",
+        "cache-control": "no-cache, no-store, must-revalidate, private, max-age=0"
+    },
+    "BASE_CONFIG": {
+        "session_sticky_proxy": true,
+        "render_js": false,
+        "dns": true,
+        "ssl": true,
+        "country": "es",
+        "retry": 3,
+        "asp": true
+    }
+} 

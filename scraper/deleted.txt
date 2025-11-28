@@ -1,0 +1,66 @@
+Deleted Records:
+
+FirstName: s4les
+URL: https://www.idealista.com/en/pro/s4les
+Reason: duplicate
+--------------------------------------------------
+FirstName: Leendert
+URL: https://www.idealista.com/en/pro/leendert
+Reason: duplicate
+--------------------------------------------------
+FirstName: Test
+URL: https://www.idealista.com/en/pro/test
+Reason: duplicate
+--------------------------------------------------
+FirstName: Prince
+URL: https://www.idealista.com/en/pro/prince
+Reason: duplicate
+--------------------------------------------------
+FirstName: PRince
+URL: https://www.idealista.com/en/pro/prince
+Reason: duplicate
+--------------------------------------------------
+FirstName: on3
+URL: https://www.idealista.com/en/pro/on3
+Reason: duplicate
+--------------------------------------------------
+FirstName: commerzia
+URL: https://www.idealista.com/en/pro/commerzia
+Reason: duplicate
+--------------------------------------------------
+FirstName: propertissimo
+URL: https://www.idealista.com/en/pro/propertissimo
+Reason: duplicate
+--------------------------------------------------
+FirstName: solvilla
+URL: https://www.idealista.com/en/pro/solvilla
+Reason: duplicate
+--------------------------------------------------
+FirstName: nvoga
+URL: https://www.idealista.com/en/pro/nvoga
+Reason: duplicate
+--------------------------------------------------
+FirstName: mak-1
+URL: https://www.idealista.com/en/pro/mak-1
+Reason: duplicate
+--------------------------------------------------
+FirstName: mairena
+URL: https://www.idealista.com/en/pro/mairena
+Reason: duplicate
+--------------------------------------------------
+FirstName: ibercosta
+URL: https://www.idealista.com/en/pro/ibercosta
+Reason: duplicate
+--------------------------------------------------
+FirstName: helenopolis
+URL: https://www.idealista.com/en/pro/helenopolis
+Reason: duplicate
+--------------------------------------------------
+FirstName: David
+URL: https://www.idealista.com/en/pro/david
+Reason: duplicate
+--------------------------------------------------
+FirstName: alberto
+URL: https://www.idealista.com/en/pro/alberto
+Reason: duplicate
+--------------------------------------------------

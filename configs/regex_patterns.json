@@ -1,0 +1,9 @@
+{
+    "area_pattern": "(\\d+)\\s*m²\\s*built,\\s*(\\d+)\\s*m²\\s*floor area",
+    "orientation_pattern": "Orientation\\s+([\\w,\\s]+)",
+    "year_pattern": "Built in (\\d{4})",
+    "floor_pattern": "(\\d+)(?:st|nd|rd|th)\\s+floor",
+    "property_id_pattern": "/inmueble/(\\d+)/",
+    "multimedia_pattern": "var\\s+adMultimediasInfo\\s*=\\s*(\\{.*?\\});",
+    "utag_data_pattern": "var\\s+utag_data\\s*=\\s*(\\{.*?\\});"
+} 

@@ -1,0 +1,23 @@
+{
+    "setting_keywords": {
+        "Beachfront": ["beachfront", "beach front"],
+        "Commercial Area": ["commercial area", "business district"],
+        "Beachside": ["beachside", "beach side"],
+        "Village": ["village"],
+        "Close To Golf": ["golf", "golf course"],
+        "Close To Port": ["port", "harbor"],
+        "Close To Shops": ["shops", "shopping"],
+        "Close To Sea": ["sea", "beach"],
+        "Close To Town": ["town", "city center"],
+        "Close To Schools": ["school", "education"],
+        "Close To Forest": ["forest", "woodland"],
+        "Close To Marina": ["marina"],
+        "Urbanisation": ["urbanisation", "urbanization"],
+        "Front Line Beach Complex": ["front line beach"],
+        "Suburban": ["suburban"],
+        "Mountain Pueblo": ["mountain village", "pueblo"],
+        "Country": ["country", "rural"],
+        "Private": ["private community", "private area"],
+        "Public": ["public area"]
+    }
+} 

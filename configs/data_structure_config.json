@@ -1,0 +1,72 @@
+{
+    "base_structure": {
+        "_id": null,
+        "systemReference": null,
+        "owner": null,
+        "superAgent": null,
+        "isAmbassador": false,
+        "type": ["long-term-rent"],
+        "privacyStatus": "exportable",
+        "isFeatured": false,
+        "country": "Spain",
+        "province": null,
+        "municipality": null,
+        "urbanisation": null,
+        "address": null,
+        "developmentName": null,
+        "propertySubType": [],
+        "floors": 0,
+        "completedYear": null,
+        "description": null,
+        "orientation": [],
+        "additionalFeatures": [],
+        "images": [],
+        "imageTags": [],
+        "ownerDetails": {
+            "_id": null,
+            "name": null,
+            "email": null,
+            "phone": null,
+            "createdAt": null,
+            "updatedAt": null
+        },
+        "status": "active",
+        "bedsIncluded": [],
+        "constructionStatus": "completed",
+        "propertyType": "apartment",
+        "units": [{
+            "beds": 0,
+            "baths": 0,
+            "builtArea": 0,
+            "utilArea": 0,
+            "unitPlotSize": 0,
+            "parking": 0,
+            "garden": 0,
+            "pool": 0,
+            "terrace": 0,
+            "floor": null,
+            "pricing": {
+                "sales": {
+                    "_id": null,
+                    "price": 0
+                }
+            }
+        }],
+        "propertyUrl": null,
+        "totalUnits": 0,
+        "condition": [],
+        "developer": null,
+        "developmentWebsite": null,
+        "viewingContactDetails": {
+            "name": null,
+            "email": null,
+            "phone": null,
+            "salesOfficeAddress": null
+        },
+        "startingPrice": 0,
+        "rentedPrice": 0,
+        "climateControl": [],
+        "views": [],
+        "setting": []
+    }
+} 
